@@ -1,5 +1,19 @@
-# Eclipse Cargo Tracker - Applied Domain-Driven Design Blueprints for Jakarta EE
-Salam smiti mohammed
+# Cargo Tracker: CI pipeline with Jenkins and SonarQube
+
+Team DevOps project at ENSIAS (fall 2025). We forked Eclipse Cargo Tracker, a Jakarta EE reference application,
+and built a continuous integration pipeline around it.
+
+## What we added
+
+- **Jenkins pipeline** (`Jenkinsfile`), triggered on each GitHub push: build and tests with code coverage
+  (JaCoCo), then static code analysis with SonarQube
+- **Build fixes** so the pipeline runs on the Jenkins agent (Maven wrapper, `JAVA_HOME` setup)
+
+The original project documentation follows.
+
+---
+
+## Eclipse Cargo Tracker - Applied Domain-Driven Design Blueprints for Jakarta EE
 The project demonstrates how you can develop applications with Jakarta EE using widely adopted architectural best 
 practices like Domain-Driven Design (DDD). The project is based on the well-known [Java DDD sample application](https://github.com/citerus/dddsample-core) 
 developed by DDD pioneer Eric Evans' company Domain Language and the Swedish software consulting company Citerus. 
